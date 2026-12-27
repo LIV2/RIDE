@@ -90,7 +90,7 @@ You can use the following options:
 
 ### Bill of materials
 **Note**:
-* The BOM lists a Mill-Max part for the pin sockets, however you can substitute these for some 9.7mm pin sockets like [these](https://www.aliexpress.com/item/33019740866.html?spm=a2g0o.productlist.similar_items.43.4ce068b4xz903H&utparam-url=scene%3Aimage_search%7Cquery_from%3Adetail_bigimg&pdp_npi=4%40dis%21NZD%2116.79%217.71%21%21%219.24%214.24%21%402101c67a17357902339972308e0382%2167156399241%21sea%21NZ%210%21ABX)  
+* The BOM lists a Mill-Max part for the pin sockets but these are a bit expensive, you can substitute these for some female 9.7mm pin sockets like [these](https://www.aliexpress.com/item/1005004707554342.html)  
 * The 39SF010 flash can be substituted with 39SF020 or 39SF040 in TSOP-32
 
 [BOM](https://html-preview.github.io/?url=https://github.com/LIV2/RIDE/blob/master/Docs/RIDE_bom.html)  
